@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#05070d">
+    <meta name="description" content="Explore the somatic and autonomic divisions of the peripheral nervous system.">
+    <title>Peripheral Nervous System</title>
+    <link rel="icon" type="image/svg+xml" href="webicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="scripts/navigation.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="main.html#top" aria-label="NeurOβ home">
+        <img class="brand-symbol" src="webicon.svg" alt="" aria-hidden="true">
+        <span>NeurOβ<span class="brand-period">.</span></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open guide menu" aria-controls="site-menu" aria-expanded="false">
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+      </button>
+      <nav class="site-menu" id="site-menu" aria-label="Guide navigation" hidden>
+        <a class="site-menu-link" href="main.html#explorer">Explore the CNS</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="page-intro page-shell" id="overview" aria-labelledby="page-title">
+        <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span> A VISUAL GUIDE TO HUMAN PHYSIOLOGY<span class="eyebrow-rule" aria-hidden="true"></span></p>
+        <h1 id="page-title">The Peripheral <span>Nervous System</span></h1>
+        <p class="intro-description">Explore the nerves and pathways that carry information between the central nervous system and the rest of the body.</p>
+        <p class="intro-instruction"><span aria-hidden="true">＋</span> Open a division to explore its roles and pathways.</p>
+      </section>
+
+      <section class="pns-content page-shell" id="explorer" aria-label="Peripheral nervous system divisions">
+        <article class="pns-overview-card">
+          <div class="pns-overview-heading">
+            <div>
+              <p class="panel-kicker">PERIPHERAL NERVOUS SYSTEM · PNS</p>
+              <h2>Connections beyond the CNS</h2>
+            </div>
+            <span class="panel-index">FIG. 02</span>
+          </div>
+          <p class="pns-overview-copy">The PNS includes nerves and ganglia outside the brain and spinal cord. It carries sensory information toward the CNS and sends motor commands from the CNS to the body.</p>
+          <div class="pns-flow-grid" aria-label="Information flow through the peripheral nervous system">
+            <div class="pns-flow-card">
+              <span>INCOMING · AFFERENT</span>
+              <strong>Body <i aria-hidden="true">→</i> CNS</strong>
+              <p>Sensory signals travel toward the brain and spinal cord.</p>
+            </div>
+            <div class="pns-flow-card">
+              <span>OUTGOING · EFFERENT</span>
+              <strong>CNS <i aria-hidden="true">→</i> Body</strong>
+              <p>Motor commands travel from the CNS to muscles and organs.</p>
+            </div>
+          </div>
+        </article>
+
+        <details class="pns-division-card" open>
+          <summary class="pns-division-summary">
+            <span class="pns-division-index">01</span>
+            <span class="pns-division-label">
+              <span class="pns-card-kicker">SENSATION &amp; SKELETAL MUSCLE</span>
+              <strong>Somatic nervous system</strong>
+              <span class="pns-division-description">Carries body sensations to the CNS and supports voluntary skeletal-muscle movement.</span>
+            </span>
+            <span class="pns-disclosure-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="pns-division-content">
+            <h3 class="pns-component-heading">Key pathways and nerves</h3>
+            <div class="pns-role-grid">
+              <article class="pns-role-card">
+                <span>01 · SENSORY / AFFERENT</span>
+                <h3>Sensory neurons</h3>
+                <p>Sensory neurons carry signals toward the CNS. Somatic input includes touch, pain, temperature, and body position; specialized peripheral pathways also carry sight, hearing, taste, and smell.</p>
+              </article>
+              <article class="pns-role-card">
+                <span>02 · MOTOR / EFFERENT</span>
+                <h3>Motor neurons</h3>
+                <p>Carry movement commands from the CNS to skeletal muscles for voluntary actions such as reaching, walking, and speaking. They also take part in automatic somatic reflexes.</p>
+              </article>
+              <article class="pns-role-card">
+                <span>03 · CRANIAL NERVES</span>
+                <h3>12 pairs from the brain</h3>
+                <p>These nerves emerge directly from the brain or brainstem. Most serve the head and neck; the vagus nerve also reaches organs in the chest and abdomen.</p>
+              </article>
+              <article class="pns-role-card">
+                <span>04 · SPINAL NERVES</span>
+                <h3>31 pairs from the spinal cord</h3>
+                <p>They connect the spinal cord with the trunk and limbs. Most are mixed nerves, carrying sensory information toward the CNS and motor commands away from it.</p>
+              </article>
+            </div>
+            <figure class="somatic-process-figure">
+              <div class="somatic-process-frame">
+                <img
+                  class="somatic-process-image"
+                  src="images/somatic.png"
+                  alt="Diagram of somatic sensory signals traveling from skin through peripheral nerves to the spinal cord and brain, and motor commands returning to skeletal muscle."
+                  loading="lazy"
+                  decoding="async">
+              </div>
+              <figcaption class="somatic-process-caption">
+                <span>EXAMPLE · SENSORY INPUT AND MOTOR RESPONSE</span>
+                <span class="somatic-process-hint">Swipe the diagram to inspect it.</span>
+                <a href="images/somatic.png" target="_blank" rel="noopener noreferrer">Open full-size diagram ↗</a>
+              </figcaption>
+            </figure>
+            <article class="pns-reflex-card">
+              <span>WHEN A RESPONSE IS AUTOMATIC</span>
+              <h3>Somatic reflexes</h3>
+              <p>Some skeletal-muscle responses happen without a deliberate decision. A simple reflex pathway can run from a sensory receptor, through the spinal cord, and back along a motor neuron to a muscle.</p>
+              <div class="pns-reflex-flow" aria-label="Example reflex pathway">
+                <span>Receptor</span><i aria-hidden="true">→</i>
+                <span>Sensory neuron</span><i aria-hidden="true">→</i>
+                <span>Spinal cord</span><i aria-hidden="true">→</i>
+                <span>Motor neuron</span><i aria-hidden="true">→</i>
+                <span>Muscle</span>
+              </div>
+            </article>
+          </div>
+        </details>
+
+        <details class="pns-division-card">
+          <summary class="pns-division-summary">
+            <span class="pns-division-index">02</span>
+            <span class="pns-division-label">
+              <span class="pns-card-kicker">AUTOMATIC BODY REGULATION</span>
+              <strong>Autonomic nervous system</strong>
+              <span class="pns-division-description">Helps regulate cardiac muscle, smooth muscle, and glands.</span>
+            </span>
+            <span class="pns-disclosure-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="pns-division-content">
+            <div class="pns-role-grid pns-role-grid-three">
+              <article class="pns-role-card">
+                <span>01 · SYMPATHETIC</span>
+                <h3>Mobilizes resources</h3>
+                <p>Helps the body respond to challenge or activity, adjusting functions such as heart rate and energy use.</p>
+              </article>
+              <article class="pns-role-card">
+                <span>02 · PARASYMPATHETIC</span>
+                <h3>Supports recovery</h3>
+                <p>Supports routine maintenance, including digestion and energy conservation during rest.</p>
+              </article>
+              <article class="pns-role-card">
+                <span>03 · ENTERIC</span>
+                <h3>Coordinates digestion</h3>
+                <p>Networks in the digestive tract help coordinate movement and secretion, while communicating with the CNS.</p>
+              </article>
+            </div>
+          </div>
+        </details>
+
+        <aside class="pns-note">
+          <span class="pns-note-mark" aria-hidden="true">i</span>
+          <p><strong>Remember:</strong> “Somatic” does not mean every response is consciously chosen. Somatic reflexes can be automatic; the somatic system is distinguished by its sensory pathways and motor control of skeletal muscle.</p>
+        </aside>
+
+        <a class="pns-return-link" href="main.html#explorer">← Return to the CNS explorer</a>
+      </section>
+
+      <section class="source-note page-shell" aria-label="Science reference">
+        <span class="source-mark" aria-hidden="true">i</span>
+        <p>Educational overview. For additional reading, see <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/13-introduction" target="_blank" rel="noopener noreferrer">OpenStax Anatomy &amp; Physiology 2e, Chapter 13</a>.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-shell footer-content">
+        <a class="footer-brand" href="main.html#top">NeurOβ<span>.</span></a>
+        <span>HUMAN BIOLOGY · INTERACTIVE FIELD GUIDE</span>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#05070d">
+    <meta name="description" content="Explore the brain, spinal cord, and major structures of the central nervous system.">
+    <title>Central Nervous System</title>
+    <link rel="icon" type="image/svg+xml" href="webicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="scripts/main%20functions.js" defer></script>
+    <script src="scripts/navigation.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="NeurOβ home">
+        <img class="brand-symbol" src="webicon.svg" alt="" aria-hidden="true">
+        <span>NeurOβ<span class="brand-period">.</span></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open guide menu" aria-controls="site-menu" aria-expanded="false">
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+      </button>
+      <nav class="site-menu" id="site-menu" aria-label="Guide navigation" hidden>
+        <a class="site-menu-link" href="pns.html">Explore the PNS</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="page-intro page-shell" id="overview" aria-labelledby="page-title">
+        <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span> A VISUAL GUIDE TO HUMAN PHYSIOLOGY<span class="eyebrow-rule" aria-hidden="true"></span></p>
+        <h1 id="page-title">The Central <span>Nervous System</span></h1>
+        <p class="intro-description">Explore the brain and spinal cord, which process information and coordinate responses throughout the body.</p>
+        <p class="intro-instruction"><span aria-hidden="true">＋</span> Select a highlighted area to learn more.</p>
+      </section>
+
+      <section class="explorer-section page-shell" id="explorer" aria-label="Interactive central nervous system map">
+        <div class="infographic-panel" id="infographic-panel">
+          <header class="panel-heading">
+            <div>
+              <p class="panel-kicker">CENTRAL NERVOUS SYSTEM · CNS</p>
+              <h2 id="panel-title">The body's control center</h2>
+            </div>
+            <span class="panel-index">FIG. 01</span>
+          </header>
+
+          <figure class="anatomy-stage" id="anatomy-stage" aria-label="Nervous system illustration with selectable brain and spinal cord regions">
+            <div class="anatomy-artwork" id="anatomy-artwork"></div>
+            <div class="hotspot-layer" id="hotspot-layer" aria-label="Central nervous system areas"></div>
+            <div class="brain-focus" id="brain-focus" hidden>
+              <button class="brain-focus-back" id="brain-focus-back" type="button">← Back to full system</button>
+              <div class="brain-artwork" id="brain-artwork">
+                <img class="brain-focus-image" src="images/brainsystem.png" alt="Colored side-view diagram of the brain and brainstem.">
+                <div class="brain-hotspot-layer" id="brain-hotspot-layer" aria-label="Brain regions"></div>
+              </div>
+            </div>
+            <div class="spinal-focus" id="spinal-focus" hidden>
+              <button class="spinal-focus-back" id="spinal-focus-back" type="button">← Back to full system</button>
+              <div class="spinal-artwork" id="spinal-artwork">
+                <img class="spinal-focus-image" src="images/spinalcord.png" alt="Cross-section of the spinal cord with gray matter, white matter, and nerve roots.">
+                <div class="spinal-hotspot-layer" id="spinal-hotspot-layer" aria-label="Spinal cord structures"></div>
+              </div>
+            </div>
+          </figure>
+
+          <section class="brain-focus-details" id="brain-focus-details" aria-labelledby="brain-focus-title" hidden>
+            <p class="panel-kicker">CENTRAL NERVOUS SYSTEM · FOCUSED VIEW</p>
+            <h3 id="brain-focus-title">Brain</h3>
+            <p class="brain-focus-summary" id="brain-focus-summary"></p>
+            <div class="key-fact">
+              <span>KEY FACT</span>
+              <p id="brain-focus-fact"></p>
+            </div>
+          </section>
+
+          <section class="spinal-focus-details" id="spinal-focus-details" aria-labelledby="spinal-focus-title" hidden>
+            <p class="panel-kicker">CENTRAL NERVOUS SYSTEM · FOCUSED VIEW</p>
+            <h3 id="spinal-focus-title">Spinal cord</h3>
+            <p class="spinal-focus-summary" id="spinal-focus-summary"></p>
+            <div class="key-fact">
+              <span>KEY FACT</span>
+              <p id="spinal-focus-fact"></p>
+            </div>
+          </section>
+
+          <aside class="area-popover" id="area-popover" aria-labelledby="popover-title" aria-live="polite" hidden>
+            <div class="popover-heading">
+              <div>
+                <span class="popover-kicker" id="popover-kicker"></span>
+                <h3 id="popover-title"></h3>
+              </div>
+              <button class="popover-close" id="popover-close" type="button" aria-label="Close details">×</button>
+            </div>
+            <p class="popover-summary" id="popover-summary"></p>
+            <div class="key-fact">
+              <span>KEY FACT</span>
+              <p id="popover-fact"></p>
+            </div>
+          </aside>
+
+          <p class="panel-footnote">Simplified anatomy for learning</p>
+        </div>
+      </section>
+
+      <a class="next-guide page-shell" href="pns.html">
+        <span class="next-guide-index" aria-hidden="true">02</span>
+        <span class="next-guide-copy">
+          <span class="next-guide-kicker">NEXT FIELD GUIDE · PNS</span>
+          <strong>Continue to the Peripheral Nervous System</strong>
+          <span>Explore how nerves carry information between the CNS and the body.</span>
+        </span>
+        <span class="next-guide-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <section class="source-note page-shell" aria-label="Science reference">
+        <span class="source-mark" aria-hidden="true">i</span>
+        <p>Educational overview. For additional reading, see <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/12-introduction" target="_blank" rel="noopener noreferrer">OpenStax Anatomy &amp; Physiology 2e, Chapter 12</a>.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-shell footer-content">
+        <a class="footer-brand" href="#top">NeurOβ<span>.</span></a>
+        <span>HUMAN BIOLOGY · INTERACTIVE FIELD GUIDE</span>
+      </div>
+    </footer>
+  </body>
+</html>
